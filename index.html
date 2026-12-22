@@ -1,0 +1,1344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GIVA Store Review Audit - India</title>
+  <style>
+    :root {
+      /* Sampled directly from giva.co (primary button #E9718B, brand burgundy #5A1A31) */
+      --accent: #E9718B;
+      --accent-deep: #5A1A31;
+      --accent-soft: #FCEBEF;
+      --accent-border: #F2C4CE;
+
+      --bg: #FAF8F7;
+      --surface: #FFFFFF;
+      --surface-subtle: #F4F0EE;
+      --ink: #121212;
+      --ink-muted: #524C4E;
+      --ink-faint: #787073;
+      --border: #E5DFDD;
+      --border-strong: #CFC7C4;
+      --neutral-bar: #3A3537;
+      --neutral-light: #B7B0B2;
+      --warn-bg: #FFF3F5;
+      --warn-ink: #7F1D3A;
+      --ok-ink: #1F5B3A;
+      --ok-bg: #EDF7F1;
+
+      --font-sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    a {
+      color: var(--accent-deep);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    a:hover {
+      color: var(--accent);
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    /* Header */
+    .masthead {
+      border-top: 4px solid var(--accent-deep);
+      border-bottom: 1px solid var(--border-strong);
+      padding: 20px 0 16px;
+      margin-bottom: 16px;
+    }
+    .masthead-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    .masthead h1 {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .masthead-meta {
+      font-size: 12px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .masthead-meta span {
+      white-space: nowrap;
+    }
+    .disclosure {
+      margin-top: 10px;
+      padding: 10px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .disclosure strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: 12px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 145px;
+    }
+    .filter-group label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+    }
+    .filter-group select,
+    .filter-group input {
+      height: 34px;
+      padding: 0 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 13px;
+      font-family: inherit;
+    }
+    .filter-group select:focus,
+    .filter-group input:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: -1px;
+    }
+    .filter-actions {
+      margin-left: auto;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn {
+      height: 34px;
+      padding: 0 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:hover {
+      background: var(--surface-subtle);
+    }
+    .btn-primary {
+      background: var(--accent-deep);
+      border-color: var(--accent-deep);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: #421223;
+      border-color: #421223;
+    }
+    .filter-status {
+      width: 100%;
+      font-size: 12px;
+      color: var(--ink-faint);
+      padding-top: 6px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Headline Strip */
+    .headline-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 820px) {
+      .headline-strip { grid-template-columns: 1fr; }
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--ink);
+      padding: 16px 18px;
+    }
+    .kpi-card.accent {
+      border-top-color: var(--accent);
+    }
+    .kpi-card.deep {
+      border-top-color: var(--accent-deep);
+    }
+    .kpi-label {
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+    .kpi-value {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-card.deep .kpi-value {
+      color: var(--accent-deep);
+    }
+    .kpi-sub {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      line-height: 1.4;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sections */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 20px;
+      margin-bottom: 22px;
+    }
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .section-note {
+      font-size: 12px;
+      color: var(--ink-faint);
+    }
+
+    /* Two-column grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    @media (max-width: 900px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+    th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+      padding: 8px 10px;
+      border-bottom: 2px solid var(--border-strong);
+      background: var(--surface-subtle);
+      white-space: nowrap;
+    }
+    th.num-col, td.num-col {
+      text-align: right;
+    }
+    th.sortable {
+      cursor: pointer;
+      user-select: none;
+    }
+    th.sortable:hover {
+      color: var(--accent-deep);
+    }
+    td {
+      padding: 8px 10px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:hover {
+      background: #FCF9FA;
+    }
+
+    /* Badges */
+    .tag {
+      display: inline-block;
+      padding: 1px 6px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+    .tag-new {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-deep);
+    }
+    .tag-mature {
+      background: #EFECEE;
+      border-color: #D2CCCE;
+      color: #363032;
+    }
+    .tag-warn {
+      background: var(--warn-bg);
+      border-color: var(--accent-border);
+      color: var(--warn-ink);
+    }
+    .tag-ok {
+      background: var(--ok-bg);
+      border-color: #B9DFC8;
+      color: var(--ok-ink);
+    }
+
+    /* Bar charts */
+    .chart-block {
+      margin-top: 6px;
+    }
+    .chart-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .swatch {
+      width: 11px;
+      height: 11px;
+      display: inline-block;
+    }
+    .bar-row {
+      margin-bottom: 12px;
+    }
+    .bar-row-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      margin-bottom: 4px;
+    }
+    .bar-row-label strong {
+      font-weight: 600;
+    }
+    .bar-track {
+      height: 12px;
+      background: var(--surface-subtle);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 3px;
+    }
+    .bar-fill {
+      height: 100%;
+      transition: width 0.2s ease;
+    }
+    .bar-fill.primary { background: var(--accent); }
+    .bar-fill.deep { background: var(--accent-deep); }
+    .bar-fill.neutral { background: var(--neutral-bar); }
+    .bar-fill.muted { background: var(--neutral-light); }
+
+    /* Quoted reviews inside Bottom 25 */
+    .quote-cell {
+      max-width: 420px;
+      min-width: 260px;
+    }
+    .quote-box {
+      padding: 6px 8px;
+      background: var(--bg);
+      border-left: 2px solid var(--accent);
+      font-size: 12px;
+      line-height: 1.45;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .quote-box:last-child { margin-bottom: 0; }
+    .quote-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      font-size: 11px;
+      color: var(--ink-faint);
+      margin-bottom: 3px;
+    }
+    .quote-text {
+      color: var(--ink);
+    }
+    .toggle-quotes {
+      background: none;
+      border: none;
+      padding: 2px 0;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent-deep);
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* Metro comparison cards */
+    .metric-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 640px) {
+      .metric-pair { grid-template-columns: 1fr; }
+    }
+    .stat-box {
+      border: 1px solid var(--border);
+      padding: 14px;
+      background: var(--bg);
+    }
+    .stat-box h3 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent-deep);
+    }
+    .stat-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 13px;
+    }
+    .stat-line:last-child { border-bottom: none; }
+    .stat-line span:first-child { color: var(--ink-muted); }
+    .stat-line span:last-child { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+    /* Limitations */
+    .limitations {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-strong);
+      padding: 18px 20px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .limitations h2 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+    }
+    .limitations ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .limitations li {
+      margin-bottom: 6px;
+    }
+    .limitations li strong {
+      color: var(--ink);
+    }
+
+    /* Low-data controls */
+    .low-data-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .low-data-controls input {
+      height: 32px;
+      padding: 0 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      font-size: 13px;
+      min-width: 240px;
+    }
+
+    .empty-state {
+      padding: 24px;
+      text-align: center;
+      color: var(--ink-faint);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead">
+      <div class="masthead-top">
+        <h1>GIVA Store Review Audit - India</h1>
+        <div class="masthead-meta" id="masthead-meta">
+          <span>Loading data/stores.json…</span>
+        </div>
+      </div>
+      <div class="disclosure">
+        <strong>Scope &amp; Notice:</strong> Public Google Maps review audit of GIVA retail outlets in India, store by store, as of <span id="disc-date">—</span>. Uses only publicly visible Google Maps listings and reviews. This is not a customer survey, and nothing on this page describes company practice. Every figure is computed directly from <a href="data/stores.json" target="_blank" rel="noopener">data/stores.json</a>.
+      </div>
+    </header>
+
+    <!-- Filters -->
+    <section class="filter-bar" aria-label="Filters and export">
+      <div class="filter-group">
+        <label for="f-cohort">Cohort (Opening Proxy)</label>
+        <select id="f-cohort">
+          <option value="all">All cohorts</option>
+          <option value="last_18m">Last 18 months (proxy)</option>
+          <option value="mature">Mature base (&gt;18m)</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="f-city">City</label>
+        <select id="f-city">
+          <option value="all">All cities</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="f-format">Store Format</label>
+        <select id="f-format">
+          <option value="all">All formats</option>
+          <option value="mall">Mall</option>
+          <option value="high_street">High Street</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="f-metro">Market Tier</label>
+        <select id="f-metro">
+          <option value="all">Metro &amp; Non-Metro</option>
+          <option value="metro">Metro only</option>
+          <option value="non_metro">Non-Metro only</option>
+        </select>
+      </div>
+      <div class="filter-actions">
+        <button type="button" class="btn" id="btn-reset">Reset</button>
+        <button type="button" class="btn btn-primary" id="btn-csv">Export CSV</button>
+      </div>
+      <div class="filter-status" id="filter-status">
+        <span>Showing all qualifying stores (30+ written reviews).</span>
+        <span class="num" id="filter-count">—</span>
+      </div>
+    </section>
+
+    <!-- Headline Strip (3 numbers) -->
+    <section class="headline-strip" aria-label="Headline audit metrics">
+      <div class="kpi-card">
+        <div class="kpi-label">Stores Analysed (30+ Written Reviews)</div>
+        <div class="kpi-value" id="kpi-stores">—</div>
+        <div class="kpi-sub" id="kpi-stores-sub">—</div>
+      </div>
+      <div class="kpi-card accent">
+        <div class="kpi-label">New-Cohort vs Mature Rating Gap</div>
+        <div class="kpi-value" id="kpi-gap">—</div>
+        <div class="kpi-sub" id="kpi-gap-sub">—</div>
+      </div>
+      <div class="kpi-card deep">
+        <div class="kpi-label">Share of 1–2 Star Reviews Unanswered</div>
+        <div class="kpi-value" id="kpi-unanswered">—</div>
+        <div class="kpi-sub" id="kpi-unanswered-sub">—</div>
+      </div>
+    </section>
+
+    <!-- Cohort Comparison + Chart -->
+    <section class="section" id="sec-cohort">
+      <div class="section-head">
+        <h2>Cohort Comparison: Last 18 Months vs Mature Base</h2>
+        <span class="section-note">Cohort inferred from earliest observed review date (proxy for opening date, not a confirmed opening date)</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background:var(--accent)"></span>Last 18 months (proxy)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--accent-deep)"></span>Mature base (&gt;18m)</span>
+          </div>
+          <div id="cohort-chart" class="chart-block"></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Metric (Qualifying Stores)</th>
+                <th class="num-col">Last 18m (Proxy)</th>
+                <th class="num-col">Mature Base</th>
+                <th class="num-col">Diff</th>
+              </tr>
+            </thead>
+            <tbody id="cohort-table-body"></tbody>
+          </table>
+          <div style="margin-top:12px;font-size:12px;color:var(--ink-muted);" id="cohort-theme-summary"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metro vs Non-Metro & Theme Breakdown Bottom 25 vs Top 25 -->
+    <div class="grid-2">
+      <section class="section" id="sec-metro">
+        <div class="section-head">
+          <h2>Metro vs Non-Metro</h2>
+          <span class="section-note" id="metro-footprint-note">—</span>
+        </div>
+        <div class="metric-pair" id="metro-cards"></div>
+      </section>
+
+      <section class="section" id="sec-themes">
+        <div class="section-head">
+          <h2>Failure Themes: Bottom 25 vs Top 25</h2>
+          <span class="section-note" id="theme-slice-note">Share of 1–2 star written reviews mentioning each theme</span>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="swatch" style="background:var(--accent-deep)"></span>Bottom 25 stores</span>
+          <span class="legend-item"><span class="swatch" style="background:var(--accent)"></span>Top 25 stores</span>
+        </div>
+        <div id="theme-chart" class="chart-block"></div>
+      </section>
+    </div>
+
+    <!-- City Table -->
+    <section class="section" id="sec-cities">
+      <div class="section-head">
+        <h2>City Breakdown (Qualifying Stores, 30+ Written Reviews)</h2>
+        <span class="section-note">Click column headers to sort</span>
+      </div>
+      <div class="table-wrap">
+        <table id="city-table">
+          <thead>
+            <tr>
+              <th class="sortable" data-sort="city">City</th>
+              <th>Tier</th>
+              <th class="num-col sortable" data-sort="stores">Stores</th>
+              <th class="num-col sortable" data-sort="listing_avg">Avg Listing ★</th>
+              <th class="num-col sortable" data-sort="written_avg">Avg Written ★</th>
+              <th class="num-col sortable" data-sort="written_med">Median ★</th>
+              <th class="num-col sortable" data-sort="written_count">Written Revs</th>
+              <th class="num-col sortable" data-sort="low_share">1–2★ Share</th>
+              <th class="num-col sortable" data-sort="unanswered_share">Unanswered 1–2★</th>
+            </tr>
+          </thead>
+          <tbody id="city-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Bottom 25 with Quoted Reviews -->
+    <section class="section" id="sec-bottom25">
+      <div class="section-head">
+        <h2>Bottom 25 Stores with Quoted 1–2 Star Reviews</h2>
+        <span class="section-note" id="bottom25-note">Ranked by written-review average ascending, then 1–2★ share descending</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num-col">#</th>
+              <th>Store</th>
+              <th>City / Format</th>
+              <th>Cohort (Proxy)</th>
+              <th class="num-col">Listing ★</th>
+              <th class="num-col">Written ★ (Med)</th>
+              <th class="num-col">Written</th>
+              <th class="num-col">1–2★ Share</th>
+              <th class="num-col">Unanswered</th>
+              <th>Quoted 1–2★ Reviews</th>
+            </tr>
+          </thead>
+          <tbody id="bottom25-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Low-Data Table (<30 written reviews, excluded from all averages) -->
+    <section class="section" id="sec-lowdata">
+      <div class="section-head">
+        <h2>Low-Data Outlets (&lt;30 Written Reviews — Excluded from All Averages &amp; Ranks)</h2>
+        <span class="section-note" id="lowdata-note">—</span>
+      </div>
+      <div class="low-data-controls">
+        <input type="search" id="lowdata-search" placeholder="Filter low-data outlets by name, city, or state…" aria-label="Filter low-data outlets" />
+        <button type="button" class="btn" id="btn-lowdata-toggle">Show all</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Store</th>
+              <th>City</th>
+              <th>State</th>
+              <th>Format</th>
+              <th class="num-col">Listing ★</th>
+              <th class="num-col">Total Revs</th>
+              <th class="num-col">Written Sampled</th>
+              <th>Exclusion Reason</th>
+            </tr>
+          </thead>
+          <tbody id="lowdata-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Limitations Block -->
+    <section class="limitations" id="sec-limitations">
+      <h2>Methodology &amp; Limitations</h2>
+      <ul id="limitations-list"></ul>
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      const THEME_META = [
+        { key: 'exchange_return', label: 'Exchange & Return' },
+        { key: 'billing', label: 'Billing & Pricing' },
+        { key: 'product_quality', label: 'Product Quality & Tarnish' },
+        { key: 'wait_counter', label: 'Wait at the Counter' },
+        { key: 'staff_service', label: 'Staff Conduct & Promo Calls' },
+      ];
+
+      let DATA = null;
+      let citySort = { key: 'low_share', dir: -1 };
+      let lowDataShowAll = false;
+
+      const $ = (id) => document.getElementById(id);
+
+      function esc(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function fmtNum(n, d = 0) {
+        if (n === null || n === undefined || Number.isNaN(n)) return '—';
+        return Number(n).toLocaleString('en-IN', {
+          minimumFractionDigits: d,
+          maximumFractionDigits: d,
+        });
+      }
+
+      function fmtPct(n, d = 1) {
+        if (n === null || n === undefined || Number.isNaN(n)) return '—';
+        return `${Number(n).toFixed(d)}%`;
+      }
+
+      function avg(arr, fn) {
+        const vals = arr.map(fn).filter((v) => typeof v === 'number' && !Number.isNaN(v));
+        if (!vals.length) return null;
+        return vals.reduce((a, b) => a + b, 0) / vals.length;
+      }
+
+      function median(arr) {
+        const vals = arr.filter((v) => typeof v === 'number' && !Number.isNaN(v)).sort((a, b) => a - b);
+        if (!vals.length) return null;
+        const m = Math.floor(vals.length / 2);
+        return vals.length % 2 ? vals[m] : (vals[m - 1] + vals[m]) / 2;
+      }
+
+      function getFilteredStores() {
+        const cohort = $('f-cohort').value;
+        const city = $('f-city').value;
+        const format = $('f-format').value;
+        const metro = $('f-metro').value;
+        return DATA.stores.filter((s) => {
+          if (cohort !== 'all' && s.cohort !== cohort) return false;
+          if (city !== 'all' && s.city !== city) return false;
+          if (format !== 'all' && s.format !== format) return false;
+          if (metro === 'metro' && !s.metro) return false;
+          if (metro === 'non_metro' && s.metro) return false;
+          return true;
+        });
+      }
+
+      function summarizeGroup(list) {
+        const n = list.length;
+        const writtenTotal = list.reduce((s, x) => s + x.written_review_count, 0);
+        const lowTotal = list.reduce((s, x) => s + x.low_star_count, 0);
+        const unansweredTotal = list.reduce((s, x) => s + x.unanswered_low_star_count, 0);
+        const themes = {};
+        for (const t of THEME_META) {
+          themes[t.key] = list.reduce((s, x) => s + (x.themes?.[t.key] || 0), 0);
+        }
+        return {
+          n,
+          listingAvg: avg(list, (x) => x.rating),
+          listingMed: median(list.map((x) => x.rating)),
+          writtenAvg: avg(list, (x) => x.written_avg_rating),
+          writtenMed: median(list.map((x) => x.written_avg_rating)),
+          writtenTotal,
+          lowTotal,
+          lowShare: writtenTotal ? (lowTotal / writtenTotal) * 100 : null,
+          unansweredTotal,
+          unansweredShare: lowTotal ? (unansweredTotal / lowTotal) * 100 : null,
+          replyRate: lowTotal ? ((lowTotal - unansweredTotal) / lowTotal) * 100 : null,
+          mallShare: n ? (list.filter((x) => x.format === 'mall').length / n) * 100 : null,
+          themes,
+        };
+      }
+
+      function renderHeadline(filtered) {
+        const m = DATA.meta;
+        const allStats = summarizeGroup(filtered);
+        const newList = filtered.filter((s) => s.cohort === 'last_18m');
+        const matList = filtered.filter((s) => s.cohort === 'mature');
+        const newS = summarizeGroup(newList);
+        const matS = summarizeGroup(matList);
+
+        $('kpi-stores').textContent = fmtNum(allStats.n);
+        $('kpi-stores-sub').textContent =
+          `${fmtNum(allStats.writtenTotal)} written reviews analysed · ${fmtNum(m.discovered_outlets)} India outlets discovered (${fmtNum(m.low_data_outlets)} excluded <30 written)`;
+
+        if (newS.n > 0 && matS.n > 0) {
+          const listDiff = newS.listingAvg - matS.listingAvg;
+          const writDiff = newS.writtenAvg - matS.writtenAvg;
+          const sign = listDiff >= 0 ? '+' : '';
+          $('kpi-gap').textContent = `${sign}${listDiff.toFixed(2)}★`;
+          $('kpi-gap-sub').textContent =
+            `Last 18m (n=${newS.n}): ${newS.listingAvg.toFixed(2)}★ listing (${newS.writtenAvg.toFixed(2)}★ written) vs Mature (n=${matS.n}): ${matS.listingAvg.toFixed(2)}★ (${matS.writtenAvg.toFixed(2)}★ written, ${writDiff >= 0 ? '+' : ''}${writDiff.toFixed(2)}★ gap)`;
+        } else {
+          $('kpi-gap').textContent = 'n/a';
+          $('kpi-gap-sub').textContent = 'Active filter isolates a single cohort; reset cohort filter to view gap.';
+        }
+
+        $('kpi-unanswered').textContent = fmtPct(allStats.unansweredShare);
+        $('kpi-unanswered-sub').textContent =
+          `${fmtNum(allStats.unansweredTotal)} of ${fmtNum(allStats.lowTotal)} 1–2★ written reviews have no owner reply (${fmtPct(allStats.lowShare)} of written reviews are 1–2★)`;
+      }
+
+      function renderCohort(filtered) {
+        const newS = summarizeGroup(filtered.filter((s) => s.cohort === 'last_18m'));
+        const matS = summarizeGroup(filtered.filter((s) => s.cohort === 'mature'));
+
+        // Horizontal comparison bar chart
+        const bars = [
+          {
+            label: 'Average Listing Rating (out of 5.0★)',
+            v1: newS.listingAvg,
+            v2: matS.listingAvg,
+            max: 5,
+            fmt: (v) => (v == null ? '—' : `${v.toFixed(2)}★`),
+          },
+          {
+            label: 'Average Written-Review Rating (out of 5.0★)',
+            v1: newS.writtenAvg,
+            v2: matS.writtenAvg,
+            max: 5,
+            fmt: (v) => (v == null ? '—' : `${v.toFixed(2)}★`),
+          },
+          {
+            label: '1–2 Star Share of Written Reviews (%)',
+            v1: newS.lowShare,
+            v2: matS.lowShare,
+            max: Math.max(10, newS.lowShare || 0, matS.lowShare || 0),
+            fmt: (v) => fmtPct(v),
+          },
+          {
+            label: 'Owner Reply Rate on 1–2 Star Reviews (%)',
+            v1: newS.replyRate,
+            v2: matS.replyRate,
+            max: 100,
+            fmt: (v) => fmtPct(v),
+          },
+        ];
+
+        $('cohort-chart').innerHTML = bars.map((b) => {
+          const w1 = b.v1 == null ? 0 : Math.min(100, (b.v1 / b.max) * 100);
+          const w2 = b.v2 == null ? 0 : Math.min(100, (b.v2 / b.max) * 100);
+          return `
+            <div class="bar-row">
+              <div class="bar-row-label">
+                <strong>${esc(b.label)}</strong>
+                <span class="num">Last 18m: ${b.fmt(b.v1)} &nbsp;|&nbsp; Mature: ${b.fmt(b.v2)}</span>
+              </div>
+              <div class="bar-track" title="Last 18 months: ${b.fmt(b.v1)}">
+                <div class="bar-fill primary" style="width:${w1.toFixed(1)}%"></div>
+              </div>
+              <div class="bar-track" title="Mature base: ${b.fmt(b.v2)}">
+                <div class="bar-fill deep" style="width:${w2.toFixed(1)}%"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        // Cohort table
+        const diffStr = (a, b, suffix = '', d = 2) => {
+          if (a == null || b == null) return '—';
+          const diff = a - b;
+          return `${diff >= 0 ? '+' : ''}${diff.toFixed(d)}${suffix}`;
+        };
+
+        const rows = [
+          ['Qualifying stores (30+ written)', fmtNum(newS.n), fmtNum(matS.n), '—'],
+          ['Written reviews analysed', fmtNum(newS.writtenTotal), fmtNum(matS.writtenTotal), '—'],
+          ['Avg / Median listing rating', newS.listingAvg != null ? `${newS.listingAvg.toFixed(2)}★ / ${newS.listingMed.toFixed(1)}★` : '—', matS.listingAvg != null ? `${matS.listingAvg.toFixed(2)}★ / ${matS.listingMed.toFixed(1)}★` : '—', diffStr(newS.listingAvg, matS.listingAvg, '★', 2)],
+          ['Avg / Median written rating', newS.writtenAvg != null ? `${newS.writtenAvg.toFixed(2)}★ / ${newS.writtenMed.toFixed(2)}★` : '—', matS.writtenAvg != null ? `${matS.writtenAvg.toFixed(2)}★ / ${matS.writtenMed.toFixed(2)}★` : '—', diffStr(newS.writtenAvg, matS.writtenAvg, '★', 2)],
+          ['1–2★ share of written reviews', fmtPct(newS.lowShare), fmtPct(matS.lowShare), diffStr(newS.lowShare, matS.lowShare, ' pp', 1)],
+          ['Unanswered 1–2★ share', newS.lowTotal ? `${fmtPct(newS.unansweredShare)} (${newS.unansweredTotal}/${newS.lowTotal})` : '—', matS.lowTotal ? `${fmtPct(matS.unansweredShare)} (${matS.unansweredTotal}/${matS.lowTotal})` : '—', diffStr(newS.unansweredShare, matS.unansweredShare, ' pp', 1)],
+          ['Owner reply rate on 1–2★', fmtPct(newS.replyRate), fmtPct(matS.replyRate), diffStr(newS.replyRate, matS.replyRate, ' pp', 1)],
+        ];
+
+        $('cohort-table-body').innerHTML = rows.map((r) => `
+          <tr>
+            <td>${esc(r[0])}</td>
+            <td class="num-col">${esc(r[1])}</td>
+            <td class="num-col">${esc(r[2])}</td>
+            <td class="num-col"><strong>${esc(r[3])}</strong></td>
+          </tr>
+        `).join('');
+
+        // Failure theme comparison note across cohorts
+        const matTopThemes = THEME_META.slice(0, 4)
+          .map((t) => `${t.label}: ${matS.themes[t.key]} (${matS.lowTotal ? ((matS.themes[t.key] / matS.lowTotal) * 100).toFixed(0) : 0}%)`)
+          .join(' · ');
+        const newTopThemes = newS.lowTotal
+          ? THEME_META.slice(0, 4)
+              .map((t) => `${t.label}: ${newS.themes[t.key]}`)
+              .join(' · ')
+          : '0 1–2★ reviews in filtered last-18m stores';
+
+        $('cohort-theme-summary').innerHTML =
+          `<strong>Failure modes by cohort (1–2★ mentions):</strong><br>` +
+          `Mature (n=${matS.lowTotal} 1–2★): ${esc(matTopThemes)}.<br>` +
+          `Last 18m proxy (n=${newS.lowTotal} 1–2★): ${esc(newTopThemes)}.`;
+      }
+
+      function renderMetro(filtered) {
+        const m = DATA.meta;
+        const discMetroPct = ((m.discovered_metro_count / m.discovered_outlets) * 100).toFixed(1);
+        $('metro-footprint-note').textContent =
+          `Discovered footprint: ${m.discovered_metro_count}/${m.discovered_outlets} (${discMetroPct}%) metro vs ~${m.reference_footprint.reported_metro_share_pct}% reported`;
+
+        const met = summarizeGroup(filtered.filter((s) => s.metro));
+        const non = summarizeGroup(filtered.filter((s) => !s.metro));
+
+        const card = (title, s) => `
+          <div class="stat-box">
+            <h3>${esc(title)} (n=${fmtNum(s.n)})</h3>
+            <div class="stat-line"><span>Written reviews</span><span>${fmtNum(s.writtenTotal)}</span></div>
+            <div class="stat-line"><span>Avg / Median listing ★</span><span>${s.listingAvg != null ? `${s.listingAvg.toFixed(2)}★ / ${s.listingMed.toFixed(1)}★` : '—'}</span></div>
+            <div class="stat-line"><span>Avg written ★</span><span>${s.writtenAvg != null ? `${s.writtenAvg.toFixed(2)}★` : '—'}</span></div>
+            <div class="stat-line"><span>1–2★ share</span><span>${fmtPct(s.lowShare)} (${s.lowTotal})</span></div>
+            <div class="stat-line"><span>Unanswered 1–2★</span><span>${s.lowTotal ? `${fmtPct(s.unansweredShare)} (${s.unansweredTotal}/${s.lowTotal})` : '—'}</span></div>
+            <div class="stat-line"><span>Mall format share</span><span>${fmtPct(s.mallShare, 0)}</span></div>
+          </div>
+        `;
+        $('metro-cards').innerHTML = card('Metro Stores', met) + card('Non-Metro Stores', non);
+      }
+
+      function renderThemes(filtered) {
+        if (!filtered.length) {
+          $('theme-chart').innerHTML = '<div class="empty-state">No qualifying stores match the active filters.</div>';
+          return;
+        }
+        // Bottom 25 (worst written_avg_rating, then highest low_star_share)
+        const worstFirst = [...filtered].sort((a, b) =>
+          a.written_avg_rating - b.written_avg_rating ||
+          b.low_star_share - a.low_star_share ||
+          (a.rating || 5) - (b.rating || 5)
+        );
+        const bestFirst = [...filtered].sort((a, b) =>
+          b.written_avg_rating - a.written_avg_rating ||
+          a.low_star_share - b.low_star_share ||
+          (b.rating || 0) - (a.rating || 0)
+        );
+
+        const k = Math.min(25, filtered.length);
+        const botSlice = worstFirst.slice(0, k);
+        const topSlice = bestFirst.slice(0, k);
+        const botS = summarizeGroup(botSlice);
+        const topS = summarizeGroup(topSlice);
+
+        const overlapNote = filtered.length < 50
+          ? ` (n=${filtered.length}; Bottom ${k} has ${botS.lowTotal} 1–2★ revs, Top ${k} has ${topS.lowTotal} 1–2★ revs)`
+          : ` (Bottom 25: ${botS.lowTotal} 1–2★ revs; Top 25: ${topS.lowTotal} 1–2★ revs)`;
+        $('theme-slice-note').textContent = `Share of 1–2★ written reviews mentioning theme${overlapNote}`;
+
+        const maxPct = Math.max(
+          25,
+          ...THEME_META.map((t) => Math.max(
+            botS.lowTotal ? (botS.themes[t.key] / botS.lowTotal) * 100 : 0,
+            topS.lowTotal ? (topS.themes[t.key] / topS.lowTotal) * 100 : 0
+          ))
+        );
+
+        $('theme-chart').innerHTML = THEME_META.map((t) => {
+          const bCount = botS.themes[t.key];
+          const tCount = topS.themes[t.key];
+          const bPct = botS.lowTotal ? (bCount / botS.lowTotal) * 100 : 0;
+          const tPct = topS.lowTotal ? (tCount / topS.lowTotal) * 100 : 0;
+          return `
+            <div class="bar-row">
+              <div class="bar-row-label">
+                <strong>${esc(t.label)}</strong>
+                <span class="num">Bottom ${k}: ${bPct.toFixed(1)}% (${bCount}) &nbsp;|&nbsp; Top ${k}: ${tPct.toFixed(1)}% (${tCount})</span>
+              </div>
+              <div class="bar-track" title="Bottom ${k}: ${bPct.toFixed(1)}% (${bCount}/${botS.lowTotal})">
+                <div class="bar-fill deep" style="width:${((bPct / maxPct) * 100).toFixed(1)}%"></div>
+              </div>
+              <div class="bar-track" title="Top ${k}: ${tPct.toFixed(1)}% (${tCount}/${topS.lowTotal})">
+                <div class="bar-fill primary" style="width:${((tPct / maxPct) * 100).toFixed(1)}%"></div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderCities(filtered) {
+        const map = new Map();
+        for (const s of filtered) {
+          if (!map.has(s.city)) map.set(s.city, []);
+          map.get(s.city).push(s);
+        }
+        const rows = [...map.entries()].map(([city, list]) => {
+          const st = summarizeGroup(list);
+          return {
+            city,
+            metro: list[0].metro,
+            stores: st.n,
+            listing_avg: st.listingAvg,
+            written_avg: st.writtenAvg,
+            written_med: st.writtenMed,
+            written_count: st.writtenTotal,
+            low_count: st.lowTotal,
+            low_share: st.lowShare ?? -1,
+            unanswered_count: st.unansweredTotal,
+            unanswered_share: st.unansweredShare ?? -1,
+          };
+        });
+
+        rows.sort((a, b) => {
+          const k = citySort.key;
+          if (k === 'city') return a.city.localeCompare(b.city) * citySort.dir;
+          return ((a[k] ?? -999) - (b[k] ?? -999)) * citySort.dir;
+        });
+
+        if (!rows.length) {
+          $('city-table-body').innerHTML = '<tr><td colspan="9" class="empty-state">No cities match active filters.</td></tr>';
+          return;
+        }
+
+        $('city-table-body').innerHTML = rows.map((r) => `
+          <tr>
+            <td><strong>${esc(r.city)}</strong></td>
+            <td><span class="tag">${r.metro ? 'Metro' : 'Non-Metro'}</span></td>
+            <td class="num-col">${fmtNum(r.stores)}</td>
+            <td class="num-col">${r.listing_avg != null ? r.listing_avg.toFixed(2) : '—'}</td>
+            <td class="num-col">${r.written_avg != null ? r.written_avg.toFixed(2) : '—'}</td>
+            <td class="num-col">${r.written_med != null ? r.written_med.toFixed(2) : '—'}</td>
+            <td class="num-col">${fmtNum(r.written_count)}</td>
+            <td class="num-col">${r.low_share >= 0 ? `${r.low_share.toFixed(1)}% (${r.low_count})` : '—'}</td>
+            <td class="num-col">${r.low_count > 0 ? `${r.unanswered_share.toFixed(1)}% (${r.unanswered_count}/${r.low_count})` : '—'}</td>
+          </tr>
+        `).join('');
+      }
+
+      function renderBottom25(filtered) {
+        const sorted = [...filtered].sort((a, b) =>
+          a.written_avg_rating - b.written_avg_rating ||
+          b.low_star_share - a.low_star_share ||
+          (a.rating || 5) - (b.rating || 5)
+        );
+        const slice = sorted.slice(0, 25);
+        $('bottom25-note').textContent =
+          `Showing ${slice.length} of ${filtered.length} qualifying stores · ranked by written-review avg ascending, then 1–2★ share descending`;
+
+        if (!slice.length) {
+          $('bottom25-body').innerHTML = '<tr><td colspan="10" class="empty-state">No qualifying stores match active filters.</td></tr>';
+          return;
+        }
+
+        const themeLabelMap = Object.fromEntries(THEME_META.map((t) => [t.key, t.label]));
+
+        $('bottom25-body').innerHTML = slice.map((s, idx) => {
+          const quotes = s.quoted_reviews || [];
+          const visibleQuotes = quotes.slice(0, 2);
+          const extraQuotes = quotes.slice(2);
+
+          const renderQuote = (q) => `
+            <div class="quote-box">
+              <div class="quote-meta">
+                <span class="tag tag-warn">${q.stars}★</span>
+                <span class="num">${esc(q.date)}</span>
+                <span class="tag ${q.owner_reply ? 'tag-ok' : 'tag-warn'}">${q.owner_reply ? 'Replied' : 'Unanswered'}</span>
+                ${(q.themes || []).map((th) => `<span class="tag">${esc(themeLabelMap[th] || th)}</span>`).join('')}
+              </div>
+              <div class="quote-text">“${esc(q.text)}”</div>
+            </div>
+          `;
+
+          let quotesHtml = '<span style="color:var(--ink-faint);font-size:12px;">No 1–2★ written reviews in sample</span>';
+          if (quotes.length > 0) {
+            quotesHtml = visibleQuotes.map(renderQuote).join('');
+            if (extraQuotes.length > 0) {
+              const cid = `extra-q-${idx}`;
+              quotesHtml += `
+                <div id="${cid}" style="display:none">${extraQuotes.map(renderQuote).join('')}</div>
+                <button type="button" class="toggle-quotes" data-target="${cid}" data-count="${extraQuotes.length}">
+                  + Show ${extraQuotes.length} more 1–2★ review${extraQuotes.length > 1 ? 's' : ''}
+                </button>
+              `;
+            }
+          }
+
+          const cohortTag = s.cohort === 'last_18m'
+            ? `<span class="tag tag-new">Last 18m</span>`
+            : `<span class="tag tag-mature">Mature</span>`;
+
+          return `
+            <tr>
+              <td class="num-col">${idx + 1}</td>
+              <td>
+                <a href="${esc(s.google_maps_url)}" target="_blank" rel="noopener"><strong>${esc(s.short_name)}</strong></a>
+                <div style="font-size:11.5px;color:var(--ink-faint);margin-top:2px;">Earliest rev: <span class="num">${esc(s.earliest_review_date || '—')}</span>${s.earliest_date_complete ? '' : ' (capped)'}</div>
+              </td>
+              <td>
+                ${esc(s.city)}
+                <div style="font-size:11.5px;color:var(--ink-faint);">${s.format === 'mall' ? 'Mall' : 'High Street'} · ${s.metro ? 'Metro' : 'Non-Metro'}</div>
+              </td>
+              <td>${cohortTag}</td>
+              <td class="num-col">${s.rating != null ? s.rating.toFixed(1) : '—'}</td>
+              <td class="num-col"><strong>${s.written_avg_rating.toFixed(2)}</strong> <span style="color:var(--ink-faint)">(${s.written_median_rating.toFixed(1)})</span></td>
+              <td class="num-col">${fmtNum(s.written_review_count)} <span style="color:var(--ink-faint)">/ ${fmtNum(s.total_review_count)}</span></td>
+              <td class="num-col">${s.low_star_share.toFixed(1)}% <span style="color:var(--ink-faint)">(${s.low_star_count})</span></td>
+              <td class="num-col">${s.low_star_count ? `${s.unanswered_low_star_share.toFixed(0)}% (${s.unanswered_low_star_count}/${s.low_star_count})` : '—'}</td>
+              <td class="quote-cell">${quotesHtml}</td>
+            </tr>
+          `;
+        }).join('');
+
+        // Wire expandable quote toggles
+        document.querySelectorAll('.toggle-quotes').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = $(btn.dataset.target);
+            const open = target.style.display === 'block';
+            target.style.display = open ? 'none' : 'block';
+            btn.textContent = open
+              ? `+ Show ${btn.dataset.count} more 1–2★ review${Number(btn.dataset.count) > 1 ? 's' : ''}`
+              : '− Hide extra reviews';
+          });
+        });
+      }
+
+      function renderLowData() {
+        const q = ($('lowdata-search').value || '').trim().toLowerCase();
+        const filteredLow = DATA.low_data_stores.filter((s) => {
+          if (!q) return true;
+          return `${s.short_name} ${s.name} ${s.city} ${s.state} ${s.format}`.toLowerCase().includes(q);
+        });
+        const limit = lowDataShowAll ? filteredLow.length : 25;
+        const shown = filteredLow.slice(0, limit);
+
+        $('lowdata-note').textContent =
+          `${fmtNum(filteredLow.length)} outlets below 30 written reviews (showing ${fmtNum(shown.length)})`;
+        $('btn-lowdata-toggle').textContent = lowDataShowAll
+          ? 'Show top 25'
+          : `Show all ${fmtNum(filteredLow.length)}`;
+
+        if (!shown.length) {
+          $('lowdata-body').innerHTML = '<tr><td colspan="8" class="empty-state">No low-data outlets match your search.</td></tr>';
+          return;
+        }
+
+        $('lowdata-body').innerHTML = shown.map((s) => `
+          <tr>
+            <td><a href="${esc(s.google_maps_url)}" target="_blank" rel="noopener">${esc(s.short_name)}</a></td>
+            <td>${esc(s.city)}</td>
+            <td>${esc(s.state)}</td>
+            <td>${s.format === 'mall' ? 'Mall' : 'High Street'}</td>
+            <td class="num-col">${s.rating != null ? s.rating.toFixed(1) : '—'}</td>
+            <td class="num-col">${fmtNum(s.total_review_count)}</td>
+            <td class="num-col">${fmtNum(s.written_review_count)}</td>
+            <td><span class="tag">${s.reason === 'under_30_total_reviews' ? '<30 total reviews on listing' : '<30 written reviews sampled'}</span></td>
+          </tr>
+        `).join('');
+      }
+
+      function renderLimitations() {
+        const m = DATA.meta;
+        const pctFootprint = ((m.discovered_outlets / m.reference_footprint.reported_stores) * 100).toFixed(1);
+        const items = [
+          `<strong>Scrape date:</strong> All public Google Maps listing metadata and reviews were collected on <strong>${esc(m.scrape_date)}</strong>.`,
+          `<strong>Footprint coverage:</strong> <strong>${fmtNum(m.discovered_outlets)}</strong> active GIVA retail listings were discovered across India (${pctFootprint}% of the ~${fmtNum(m.reference_footprint.reported_stores)} stores reported as of ${esc(m.reference_footprint.reported_as_of)}, with ${fmtNum(m.reference_footprint.planned_fy27)} more planned in FY27). Permanently closed listings, corporate offices, and unrelated listings were removed after deduplicating on <code>place_id</code>.`,
+          `<strong>30+ written-review threshold:</strong> Only outlets with at least <strong>${m.qualifying_threshold_written} written reviews</strong> in the collected sample (${fmtNum(m.qualifying_outlets)} stores, ${fmtNum(m.total_written_reviews_qualifying)} written reviews) enter any average, comparison, or ranking. The remaining ${fmtNum(m.low_data_outlets)} outlets appear in the separate Low-Data table above and are excluded from all averages.`,
+          `<strong>Opening date proxy:</strong> Store cohort (Last 18 months vs Mature base, cutoff ${esc(m.cohort_cutoff_date)}) is inferred from the earliest review date on the listing as a <em>proxy for opening date, not a confirmed opening date</em>. For listings whose total review count exceeds the per-store scrape cap, high cumulative review volume (206–2,082 reviews) is flagged as <code>high_volume_capped_sample</code> in <code>data/stores.json</code>.`,
+          `<strong>Review sample cap:</strong> Up to ${m.review_sample_cap} newest reviews per scraped store via Apify (<code>compass/google-maps-reviews-scraper</code>), supplemented by up to 5 Google Places API (New) reviews per store. Star-only reviews without text are excluded from written-review counts.`,
+          `<strong>No sales or internal data:</strong> This audit contains no revenue, footfall, conversion, or internal operational data. Public Google Maps reviews are self-selected and do not constitute a representative customer survey, nor do they describe company practice.`,
+        ];
+        $('limitations-list').innerHTML = items.map((li) => `<li>${li}</li>`).join('');
+      }
+
+      function exportCsv(filtered) {
+        const headers = [
+          'place_id', 'short_name', 'name', 'city', 'state', 'metro', 'format',
+          'cohort_proxy', 'cohort_basis', 'earliest_review_date', 'earliest_date_complete',
+          'listing_rating', 'total_review_count', 'written_review_count',
+          'written_avg_rating', 'written_median_rating',
+          'low_star_count', 'low_star_share_pct',
+          'unanswered_low_star_count', 'unanswered_low_star_share_pct', 'reply_rate_low_star_pct',
+          'theme_billing', 'theme_exchange_return', 'theme_wait_counter', 'theme_product_quality', 'theme_staff_service',
+          'lat', 'lng', 'google_maps_url',
+        ];
+        const csvEsc = (v) => {
+          const s = v === null || v === undefined ? '' : String(v);
+          return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+        };
+        const lines = [headers.join(',')];
+        for (const s of filtered) {
+          lines.push([
+            s.place_id, s.short_name, s.name, s.city, s.state, s.metro, s.format,
+            s.cohort, s.cohort_basis, s.earliest_review_date, s.earliest_date_complete,
+            s.rating, s.total_review_count, s.written_review_count,
+            s.written_avg_rating, s.written_median_rating,
+            s.low_star_count, s.low_star_share,
+            s.unanswered_low_star_count, s.unanswered_low_star_share, s.reply_rate_low_star,
+            s.themes?.billing || 0, s.themes?.exchange_return || 0, s.themes?.wait_counter || 0, s.themes?.product_quality || 0, s.themes?.staff_service || 0,
+            s.lat, s.lng, s.google_maps_url,
+          ].map(csvEsc).join(','));
+        }
+        const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `giva-store-review-audit-${DATA.meta.scrape_date}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+
+      function renderAll() {
+        const filtered = getFilteredStores();
+        $('filter-count').textContent =
+          `${fmtNum(filtered.length)} of ${fmtNum(DATA.stores.length)} qualifying stores selected`;
+        renderHeadline(filtered);
+        renderCohort(filtered);
+        renderMetro(filtered);
+        renderThemes(filtered);
+        renderCities(filtered);
+        renderBottom25(filtered);
+      }
+
+      async function init() {
+        try {
+          const res = await fetch('data/stores.json');
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          DATA = await res.json();
+        } catch (err) {
+          document.body.innerHTML = `<div class="container"><div class="section"><h2>Failed to load data/stores.json</h2><p>${esc(err.message)}. Serve this folder over HTTP (e.g. GitHub Pages or <code>python3 -m http.server</code>).</p></div></div>`;
+          return;
+        }
+
+        const m = DATA.meta;
+        $('disc-date').textContent = m.scrape_date;
+        $('masthead-meta').innerHTML = `
+          <span>Scrape date: <strong>${esc(m.scrape_date)}</strong></span>
+          <span>Discovered: <strong>${fmtNum(m.discovered_outlets)}</strong> / ~${fmtNum(m.reference_footprint.reported_stores)} reported</span>
+          <span>Qualifying (&ge;${m.qualifying_threshold_written} written): <strong>${fmtNum(m.qualifying_outlets)}</strong></span>
+        `;
+
+        // Populate city dropdown
+        const cities = [...new Set(DATA.stores.map((s) => s.city))].sort();
+        const citySelect = $('f-city');
+        for (const c of cities) {
+          const opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = c;
+          citySelect.appendChild(opt);
+        }
+
+        // Filter listeners
+        ['f-cohort', 'f-city', 'f-format', 'f-metro'].forEach((id) => {
+          $(id).addEventListener('change', renderAll);
+        });
+        $('btn-reset').addEventListener('click', () => {
+          $('f-cohort').value = 'all';
+          $('f-city').value = 'all';
+          $('f-format').value = 'all';
+          $('f-metro').value = 'all';
+          renderAll();
+        });
+        $('btn-csv').addEventListener('click', () => exportCsv(getFilteredStores()));
+
+        // City sort listeners
+        document.querySelectorAll('#city-table th.sortable').forEach((th) => {
+          th.addEventListener('click', () => {
+            const k = th.dataset.sort;
+            if (citySort.key === k) citySort.dir *= -1;
+            else citySort = { key: k, dir: k === 'city' ? 1 : -1 };
+            renderCities(getFilteredStores());
+          });
+        });
+
+        // Low-data controls
+        $('lowdata-search').addEventListener('input', renderLowData);
+        $('btn-lowdata-toggle').addEventListener('click', () => {
+          lowDataShowAll = !lowDataShowAll;
+          renderLowData();
+        });
+
+        renderAll();
+        renderLowData();
+        renderLimitations();
+      }
+
+      init();
+    })();
+  </script>
+</body>
+</html>
